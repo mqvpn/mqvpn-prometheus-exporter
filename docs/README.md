@@ -1,6 +1,6 @@
 # mqvpn-prometheus-exporter — Operator Guide
 
-Sidecar Prometheus exporter for the [mqvpn](https://github.com/mp0rta/mqvpn)
+Sidecar Prometheus exporter for the [mqvpn](https://github.com/mqvpn/mqvpn)
 multipath QUIC VPN server. Polls mqvpn's JSON control API and exposes
 `/metrics` in Prometheus exposition format.
 
@@ -13,12 +13,12 @@ multipath QUIC VPN server. Polls mqvpn's JSON control API and exposes
 The exporter only requires that mqvpn's control API is reachable at the
 address you pass via `--mqvpn.address`. Pick whichever launch method fits
 your existing setup; the canonical reference is the
-[mqvpn README](https://github.com/mp0rta/mqvpn/blob/main/README.md).
+[mqvpn README](https://github.com/mqvpn/mqvpn/blob/main/README.md).
 
 ```bash
 # Install script — sets up config + cert + auth key, optionally starts the server.
 # Pass --enable-control <port> to bind the control API (default port 9090).
-curl -fsSL https://github.com/mp0rta/mqvpn/releases/latest/download/install.sh \
+curl -fsSL https://github.com/mqvpn/mqvpn/releases/latest/download/install.sh \
   | sudo bash -s -- --start --enable-control 9090
 
 # Config file (INI) — add `Listen = 127.0.0.1:9090` under [Control], then:
