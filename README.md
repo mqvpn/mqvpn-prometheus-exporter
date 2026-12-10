@@ -1,6 +1,6 @@
 # mqvpn-prometheus-exporter
 
-Sidecar Prometheus exporter for the [mqvpn](https://github.com/mp0rta/mqvpn)
+Sidecar Prometheus exporter for the [mqvpn](https://github.com/mqvpn/mqvpn)
 multipath QUIC VPN server. Polls mqvpn's JSON control API and exposes
 `/metrics`.
 
@@ -12,7 +12,7 @@ multipath QUIC VPN server. Polls mqvpn's JSON control API and exposes
 > and dashboard auto-provisioned) is at [`examples/compose/`](examples/compose/README.md). Linux only.
 
 Pre-built static binaries (amd64 / arm64) are attached to
-each [GitHub Release](https://github.com/mp0rta/mqvpn-prometheus-exporter/releases).
+each [GitHub Release](https://github.com/mqvpn/mqvpn-prometheus-exporter/releases).
 Pick the archive matching your CPU.
 (`mqvpn-prometheus-exporter_<version>_linux_<arch>.tar.gz`), then:
 

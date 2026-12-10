@@ -1,5 +1,5 @@
 // Package client is a JSON-over-TCP roundtripper for the mqvpn server's
-// control API (see github.com/mp0rta/mqvpn/docs/control-api.md).
+// control API (see github.com/mqvpn/mqvpn/docs/control-api.md).
 //
 // Each Call opens a fresh TCP connection, sends the request, reads the
 // response, and closes — mirroring mqvpn's control_socket "close after
